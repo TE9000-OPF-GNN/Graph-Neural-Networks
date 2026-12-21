@@ -32,11 +32,14 @@ dependencies = [
     "notebook>=7.5.6",
     "nbconvert>=7.17.1",
     #
+    "laplace-torch==0.2.3",
 ]
 
 [dependency-groups]
 dev = [
     "ipykernel>=6.29.5",
+    "nbstripout==0.9.1",
+    "pytest==9.0.3",
 ]
 cuda = [
     "torch-cluster @ https://data.pyg.org/whl/torch-2.6.0%2Bcu124/torch_cluster-1.6.3%2Bpt26cu124-cp311-cp311-win_amd64.whl",
